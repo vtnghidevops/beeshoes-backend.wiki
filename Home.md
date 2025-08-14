@@ -1,6 +1,4 @@
-# BeeShoes Backend Wiki
-
-Welcome to the beeshoes-backend wiki!
+# Setup Repo Wiki
 
 ## Navigation
 
