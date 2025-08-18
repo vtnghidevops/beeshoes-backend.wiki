@@ -101,6 +101,13 @@ Get-Service ssh-agent | Set-Service -StartupType Automatic
 Start-Service ssh-agent
 ssh-add $env:USERPROFILE\.ssh\id_ed25519_<key-name>
 ssh-add -l  # thấy fingerprint là ok
+
+Sau đó nano C:\Users\<you>\.ssh\config thêm vào cuối file, làm tương tự cho linux
+Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519_<key-name>
+  IdentitiesOnly yes
 ```
 
 - Linux
