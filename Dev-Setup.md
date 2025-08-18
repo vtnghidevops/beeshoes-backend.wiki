@@ -48,7 +48,7 @@ SSH Key dùng để:
 - Authenticate với GitHub không cần password
 - Sign commits để verify identity
 
-**Windows (PowerShell):**
+**Windows (PowerShell) - Run as Administrator:**
 
 ```tsx
 ssh-keygen -t ed25519 -C "your-email-account" -f $env:USERPROFILE\.ssh\id_ed25519_<name-key>
