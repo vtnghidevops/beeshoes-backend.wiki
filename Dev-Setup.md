@@ -163,6 +163,7 @@ git config --global commit.gpgsign true
 mkdir .githooks
 ----
 - Tại đây có thể mở trình editor như nano paste từ bin/sh -> fi hoặc chạy lệnh dưới
+----
 cat >.githooks/prepare-commit-msg <<'SH'
 #!/bin/sh
 # Bỏ qua commit merge để đỡ rác message
