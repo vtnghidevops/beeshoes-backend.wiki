@@ -162,6 +162,7 @@ git config --global commit.gpgsign true
 ```tsx
 mkdir .githooks
 ----
+- Tại đây có thể mở trình editor như nano paste từ bin/sh -> fi hoặc chạy lệnh dưới
 cat >.githooks/prepare-commit-msg <<'SH'
 #!/bin/sh
 # Bỏ qua commit merge để đỡ rác message
@@ -176,8 +177,8 @@ if ! grep -qi '^Signed-off-by: ' "$1"; then
 fi
 SH
 ----
-chmod +x ~/.githooks/prepare-commit-msg
-git config --global core.hooksPath ~/.githooks
+chmod +x .githooks/prepare-commit-msg
+git config --global core.hooksPath .githooks
 ```
 
 - Kiểm tra sau khi đã config hết, thử git add + commit một file như cách thường làm
