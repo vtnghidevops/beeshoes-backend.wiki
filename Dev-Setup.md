@@ -179,7 +179,7 @@ fi
 SH
 ----
 chmod +x .githooks/prepare-commit-msg
-git config --global core.hooksPath .githooks
+git config core.hooksPath .githooks
 ```
 
 - Kiểm tra sau khi đã config hết, thử git add + commit một file như cách thường làm
@@ -208,10 +208,10 @@ git log -1 --pretty=%B | sed -n '/^Signed-off-by:/Ip' # Linux
 - Nếu muốn unset các config trên run các command bên dưới, lúc này có thể hoạt động theo cách thông thường, nhưng nếu muốn làm việc với các repo chính project thì sẽ bị block
 
 ```tsx
-git config --global --unset core.hooksPath
-git config --global --unset commit.gpgsign
-git config --global --unset gpg.format
-git config --global --unset user.signingkey
+git config --unset core.hooksPath
+git config --unset commit.gpgsign
+git config --unset gpg.format
+git config --unset user.signingkey
 ```
 
 B7: Khi làm việc tới mức độ nào đó, phía dev tạo pull request từ repo fork về lại repo gốc bằng cách tạo pull request như cách thông thường, rồi chờ đợi người có thẩm quyền accept pull-request để merge vào branch env tương ứng
