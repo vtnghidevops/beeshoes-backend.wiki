@@ -160,7 +160,7 @@ git config --global commit.gpgsign true
 - Sau khi config xong, ở repo này chạy tiến các lệnh sau lần lượt, nếu win không có chmod thì mở git bash khi cài đặt git và cd tới thư mục đó là được
 
 ```tsx
-mkdir ~./.githooks
+mkdir ~/.githooks
 ----
 cat > ~/.githooks/prepare-commit-msg <<'SH'
 #!/bin/sh
